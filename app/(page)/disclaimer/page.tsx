@@ -24,7 +24,7 @@ export default function DisclaimerPage() {
             </div>
             <div>
               <a
-                className="text-blue-700 font-semibold hover:underline"
+                className="text-red-700 font-semibold hover:underline"
                 href="https://pacificsekuritas.id/Download/Laporan%20Tahunan%20Pelaksanaan%20Tata%20Kelola%20Terintegrasi%20Konglomerasi%20Keuangan%20Grup%20Pacific%20Per%202017.pdf"
                 target="_blank"
               >

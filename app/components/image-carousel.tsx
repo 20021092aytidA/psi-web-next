@@ -4,7 +4,7 @@ import img2 from "../../public/asset/img/carousel-imgs/Pengumuman.jpg";
 import img3 from "../../public/asset/img/carousel-imgs/pacific.jpg";
 import img4 from "../../public/asset/img/carousel-imgs/slide15.jpg";
 import img5 from "../../public/asset/img/carousel-imgs/piagam2.jpg";
-import img6 from "../../public/asset/img/carousel-imgs/live copy.jpg";
+import img6 from "../../public/asset/img/carousel-imgs/live-copy.jpg";
 import { useEffect, useState } from "react";
 
 export default function ImageCarousel() {
